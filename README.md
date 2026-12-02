@@ -1,18 +1,39 @@
-# Aster Engineering website
+# Aster Engineering — immersive multi-page experience
 
-A premium, responsive, static company website built from the publicly discoverable information about Aster Engineering.
+A cinematic, story-led industrial website built with Vite, GSAP and Lenis.
 
-## Preview locally
-Open `index.html` in a browser. No build step is required.
+## Run locally
+Requires Node.js 20.19+ or 22.12+.
 
-## Before publishing
-1. Confirm the exact company address. Public directory listings differ on the street number, so the page currently uses the broader Talawade, Pune location.
-2. Add the verified company enquiry email in `script.js` by replacing `REPLACE-WITH-COMPANY-EMAIL`.
-3. Replace the abstract technical illustrations with approved original company/product photographs and logo if available.
-4. Review product names/specifications and legal/company details with the business owner.
+```bash
+npm install
+npm run dev
+```
+Open the localhost URL printed by Vite (usually http://localhost:5173).
 
-## Contact form
-The form validates required fields and is configured to open the visitor's email app after the company email is added in `script.js`. For server-side submissions without relying on the visitor's email app, connect a form backend (for example Formspree or your own API).
+## Production build
+```bash
+npm run build
+npm run preview
+```
 
-## Deploy
-Upload the contents of this folder to Netlify, Vercel, GitHub Pages, or any standard static web host.
+## Pages
+- `/` — Home / brand story
+- `/about` — Company story
+- `/products` — Product collection
+- `/products/needle-valves`
+- `/products/ball-valves`
+- `/products/gate-valves`
+- `/products/manifold-valves`
+- `/products/pipe-fittings`
+- `/products/siphon-tubes`
+- `/manufacturing`, `/industries`, `/gallery`, `/contact`
+
+Each product card links to a separate product page. Direct URLs and refreshes are supported by Vite's SPA fallback.
+
+## Before production launch
+- Product render illustrations are concept visuals, not actual Aster product photographs. Replace with approved company images.
+- Factory/industrial photos are remote editorial images used for layout direction; verify licensing and replace with company-owned photography.
+- Technical ratings, material grades, dimensions, pressure classes, standards and certifications are intentionally not invented. Add only verified specifications.
+- Contact form currently opens a pre-filled email draft; connect and test a real backend / company email before launch.
+- Confirm all company profile details and contact information with Aster.
